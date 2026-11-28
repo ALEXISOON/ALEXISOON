@@ -1,16 +1,28 @@
-## Hi there 👋
+### Hola, soy Alexis Coello
 
-<!--
-**ALEXISOON/ALEXISOON** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Tecnólogo Superior en Desarrollo de Software** (IST Yavirac) y estudiante de **Ingeniería de Software** en la UNIB.E (Quito, Ecuador).  
+Cuento con experiencia práctica en entornos corporativos (Grupo KFC Ecuador) construyendo APIs REST, microservicios, arquitecturas Full Stack y entornos contenerizados con Docker.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack Tecnológico
+
+* **Backend:** Node.js, NestJS, Express, TypeScript, Python, Flask, Java
+* **Frontend & Mobile:** Angular, React, Flutter, Dart, Tailwind CSS, HTML5, CSS3
+* **Bases de Datos:** PostgreSQL, SQL Server, MongoDB, TypeORM
+* **DevOps & Cloud:** Docker, Docker Compose, GitHub Actions (CI/CD), Linux VPS (SSH), Render, Vercel, Postman
+
+---
+
+### Proyectos Destacados
+
+* **SITURIN (Submódulo de Guianza Turística):** Plataforma Full Stack de 3 capas ([Backend](https://github.com/ALEXISOON/siturin-back-end) | [Frontend](https://github.com/ALEXISOON/siturin-front-end)) construida con Angular, NestJS y PostgreSQL, con autenticación JWT y validación documental.
+* **Francis Nails – Backend:** API RESTful en Node.js y TypeScript ([Repositorio](https://github.com/ALEXISOON/francis-nails-backend)) para gestión de citas, servicios, clientes y notificaciones transaccionales.
+* **Pipeline CI/CD Automatizado:** Flujo de integración y despliegue continuo ([ci-cd-coello](https://github.com/ALEXISOON/ci-cd-coello)) con GitHub Actions, Docker y Python/Flask hacia VPS y Render.
+
+---
+
+### Contacto
+
+* **LinkedIn:** [linkedin.com/in/alexis-coello-1b1b252ab](https://www.linkedin.com/in/alexis-coello-1b1b252ab/)
+* **Correo:** alexiscoello555@gmail.com
