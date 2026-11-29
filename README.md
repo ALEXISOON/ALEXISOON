@@ -19,6 +19,7 @@ Cuento con experiencia práctica en entornos corporativos (Grupo KFC Ecuador) co
 * **SITURIN (Submódulo de Guianza Turística):** Plataforma Full Stack de 3 capas ([Backend](https://github.com/ALEXISOON/siturin-back-end) | [Frontend](https://github.com/ALEXISOON/siturin-front-end)) construida con Angular, NestJS y PostgreSQL, con autenticación JWT y validación documental.
 * **Francis Nails – Backend:** API RESTful en Node.js y TypeScript ([Repositorio](https://github.com/ALEXISOON/francis-nails-backend)) para gestión de citas, servicios, clientes y notificaciones transaccionales.
 * **Pipeline CI/CD Automatizado:** Flujo de integración y despliegue continuo ([ci-cd-coello](https://github.com/ALEXISOON/ci-cd-coello)) con GitHub Actions, Docker y Python/Flask hacia VPS y Render.
+* **Store Launch Kanban:** Aplicación web y móvil estilo Kanban ([Repositorio](https://github.com/ALEXISOON/store-launch-kanban)) para gestión de aperturas de sucursales con tableros, cronogramas, gráficas, exportación a Excel y control por roles (Flutter, Node.js, Express, PostgreSQL y Docker).
 
 ---
 
