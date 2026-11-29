@@ -25,5 +25,5 @@ Cuento con experiencia práctica en entornos corporativos (Grupo KFC Ecuador) co
 
 ### Contacto
 
-* **LinkedIn:** [linkedin.com/in/alexis-coello-1b1b252ab]([https://www.linkedin.com/in/alexis-coello-dev/])
+* **LinkedIn:** [linkedin.com/in/alexis-coello-dev]([https://www.linkedin.com/in/alexis-coello-dev/])
 * **Correo:** alexiscoello555@gmail.com
